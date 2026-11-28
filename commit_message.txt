@@ -1,1 +1,1 @@
-feat: simplify validation logic [20261128_094106]
+style: improve code quality [20261128_094141]
