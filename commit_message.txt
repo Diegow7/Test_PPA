@@ -1,1 +1,1 @@
-feat: improve coverage for API routes [20261130_212904]
+fix: simplify validation logic [20261201_084245]
