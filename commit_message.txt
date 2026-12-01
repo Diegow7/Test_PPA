@@ -1,1 +1,1 @@
-docs: add plate validation helper [20261130_191311]
+chore: adjust helper functions [20261130_191441]
