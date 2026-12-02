@@ -1,1 +1,1 @@
-style: handle null values in requests [20261202_090953]
+style: add plate validation helper [20261202_105255]
