@@ -1,1 +1,1 @@
-feat: update repository structure [20261207_100532]
+docs: update validation logic [20261207_194836]
