@@ -1,1 +1,1 @@
-refactor: enhance test coverage [20261207_200806]
+style: adjust helper functions [20261207_202409]
