@@ -1,1 +1,1 @@
-fix: reorganize project files [20261208_182342]
+feat: handle null values in requests [20261208_183127]
