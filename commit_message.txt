@@ -1,1 +1,1 @@
-fix: prevent duplicate records [20261208_214053]
+style: simplify validation logic [20261208_220627]
