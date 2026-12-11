@@ -1,1 +1,1 @@
-feat: add unit tests for validators [20261211_184437]
+test: normalize code indentation [20261211_184940]
