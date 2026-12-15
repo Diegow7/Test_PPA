@@ -1,1 +1,1 @@
-feat: handle null values in requests [20261213_204333]
+style: adjust helper functions [20261214_192535]
