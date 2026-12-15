@@ -1,1 +1,1 @@
-fix: extract reusable methods [20261214_192839]
+refactor: add plate validation helper [20261214_193100]
