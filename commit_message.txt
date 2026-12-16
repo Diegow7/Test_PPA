@@ -1,1 +1,1 @@
-chore: enhance test coverage [20261215_185055]
+test: improve endpoint documentation [20261215_201224]
