@@ -1,1 +1,1 @@
-chore: add unit tests for validators [20261215_201248]
+style: adjust helper functions [20261215_201310]
