@@ -1,1 +1,1 @@
-docs: update README examples [20261216_094454]
+refactor: extract reusable methods [20261216_110533]
