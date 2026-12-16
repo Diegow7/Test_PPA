@@ -1,1 +1,1 @@
-test: improve endpoint documentation [20261215_201224]
+chore: add unit tests for validators [20261215_201248]
