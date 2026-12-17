@@ -1,1 +1,1 @@
-style: reorganize project files [20261216_220405]
+refactor: update validation logic [20261217_184922]
