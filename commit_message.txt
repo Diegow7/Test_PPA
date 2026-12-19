@@ -1,1 +1,1 @@
-fix: normalize code indentation [20261218_194508]
+style: improve endpoint documentation [20261218_194804]
