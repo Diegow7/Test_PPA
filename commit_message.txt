@@ -1,1 +1,1 @@
-style: improve endpoint documentation [20261218_194804]
+chore: simplify validation logic [20261218_194939]
