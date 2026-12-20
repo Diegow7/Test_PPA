@@ -1,1 +1,1 @@
-style: clean temporary files [20261220_112207]
+chore: handle null values in requests [20261220_115919]
