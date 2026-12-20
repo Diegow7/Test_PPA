@@ -1,1 +1,1 @@
-chore: handle null values in requests [20261220_115919]
+fix: improve search performance [20261220_115934]
