@@ -1,1 +1,1 @@
-fix: improve search performance [20261220_115934]
+style: improve endpoint documentation [20261220_120246]
