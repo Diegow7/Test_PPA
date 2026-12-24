@@ -37,7 +37,7 @@ app = FastAPI(
     docs_url="/docs",
     redoc_url="/redoc"
 )
-APP_START_TIME = time.monotonic()
+APP_START_TIME = time.time()
 
 API_KEY = (os.getenv("API_KEY") or "").strip()
 RATE_LIMIT_MAX = int(os.getenv("RATE_LIMIT_MAX", "30"))
@@ -230,7 +230,7 @@ def healthcheck():
         "version": APP_VERSION,
         "timestamp": datetime.now(timezone.utc).isoformat(timespec="seconds"),
         "historial_consultas": len(_historial_consultas),
-        "uptime_seconds": round(time.monotonic() - APP_START_TIME, 2),
+        "uptime_seconds": round(time.time() - APP_START_TIME, 2),
         "api_key_configurada": bool(API_KEY),
         "rate_limit_max": RATE_LIMIT_MAX,
         "rate_limit_window_sec": RATE_LIMIT_WINDOW_SEC,
@@ -279,146 +279,3 @@ def limpiar_historial(
         "restantes": len(_historial_consultas),
         "message": "History cleared successfully"
     }
-#*
-# AutoUpdate 2026-10-01 21:50:21
-# AutoUpdate 2026-10-02 11:26:05
-# AutoUpdate 2026-10-02 14:00:22
-# AutoUpdate 2026-10-02 19:38:52
-# AutoUpdate 2026-10-03 08:59:41
-# AutoUpdate 2026-10-04 20:32:06
-# AutoUpdate 2026-10-05 18:34:10
-# AutoUpdate 2026-10-06 20:53:27
-# AutoUpdate 2026-10-07 09:02:13
-# AutoUpdate 2026-10-07 11:26:46
-# AutoUpdate 2026-10-07 12:05:16
-# AutoUpdate 2026-10-07 14:29:34
-# AutoUpdate 2026-10-07 18:31:55
-# AutoUpdate 2026-10-08 21:21:53
-# AutoUpdate 2026-10-09 10:58:56
-# AutoUpdate 2026-10-09 14:24:53
-# AutoUpdate 2026-10-09 14:26:30
-# AutoUpdate 2026-10-09 20:09:38
-# AutoUpdate 2026-10-11 08:41:24
-# AutoUpdate 2026-10-11 11:26:03
-# AutoUpdate 2026-10-11 14:19:55
-# AutoUpdate 2026-10-11 19:54:39
-# AutoUpdate 2026-10-12 18:25:56
-# AutoUpdate 2026-10-13 19:58:11
-# AutoUpdate 2026-10-13 19:58:41
-# AutoUpdate 2026-10-13 20:01:39
-# AutoUpdate 2026-10-13 20:07:46
-# AutoUpdate 2026-10-13 20:11:43
-# AutoUpdate 2026-10-14 10:58:29
-# AutoUpdate 2026-10-14 22:20:45
-# AutoUpdate 2026-10-15 19:40:43
-# AutoUpdate 2026-10-16 18:48:14
-# AutoUpdate 2026-10-16 20:11:29
-# AutoUpdate 2026-10-17 10:09:10
-# AutoUpdate 2026-10-17 10:13:00
-# AutoUpdate 2026-10-18 10:45:31
-# AutoUpdate 2026-10-18 14:52:43
-# AutoUpdate 2026-10-18 22:48:44
-# AutoUpdate 2026-10-18 22:48:56
-# AutoUpdate 2026-10-19 18:21:29
-# AutoUpdate 2026-10-19 21:20:44
-# AutoUpdate 2026-10-19 22:28:17
-# AutoUpdate 2026-10-19 22:46:18
-# AutoUpdate 2026-10-21 07:38:12
-# AutoUpdate 2026-10-21 08:42:32
-# AutoUpdate 2026-10-21 14:16:09
-# AutoUpdate 2026-10-23 20:59:37
-# AutoUpdate 2026-10-24 15:39:27
-# AutoUpdate 2026-10-24 16:23:16
-# AutoUpdate 2026-10-25 09:35:56
-# AutoUpdate 2026-10-25 21:50:29
-# AutoUpdate 2026-10-25 22:42:13
-# AutoUpdate 2026-10-26 18:42:45
-# AutoUpdate 2026-10-26 21:11:41
-# AutoUpdate 2026-10-27 20:31:19
-# AutoUpdate 2026-10-28 07:41:31
-# AutoUpdate 2026-10-28 14:28:40
-# AutoUpdate 2026-10-28 21:55:29
-# AutoUpdate 2026-10-28 21:59:19
-# AutoUpdate 2026-10-31 08:18:41
-# AutoUpdate 2026-11-01 21:21:36
-# AutoUpdate 2026-11-03 18:59:34
-# AutoUpdate 2026-11-03 19:20:02
-# AutoUpdate 2026-11-03 19:20:08
-# AutoUpdate 2026-11-04 12:55:00
-# AutoUpdate 2026-11-04 14:10:22
-# AutoUpdate 2026-11-05 18:14:52
-# AutoUpdate 2026-11-05 18:29:45
-# AutoUpdate 2026-11-05 18:53:44
-# AutoUpdate 2026-11-05 18:56:10
-# AutoUpdate 2026-11-05 19:52:48
-# AutoUpdate 2026-11-06 20:32:21
-# AutoUpdate 2026-11-08 14:23:20
-# AutoUpdate 2026-11-08 15:03:06
-# AutoUpdate 2026-11-08 20:08:30
-# AutoUpdate 2026-11-09 18:19:37
-# AutoUpdate 2026-11-09 20:46:48
-# AutoUpdate 2026-11-10 18:03:55
-# AutoUpdate 2026-11-10 22:32:14
-# AutoUpdate 2026-11-11 12:01:50
-# AutoUpdate 2026-11-11 14:02:39
-# AutoUpdate 2026-11-11 18:36:07
-# AutoUpdate 2026-11-11 21:08:15
-# AutoUpdate 2026-11-12 18:40:02
-# AutoUpdate 2026-11-12 19:43:11
-# AutoUpdate 2026-11-13 18:45:06
-# AutoUpdate 2026-11-14 22:19:08
-# AutoUpdate 2026-11-14 22:35:03
-# AutoUpdate 2026-11-14 23:02:51
-# AutoUpdate 2026-11-14 23:03:09
-# AutoUpdate 2026-11-17 18:18:12
-# AutoUpdate 2026-11-17 18:36:05
-# AutoUpdate 2026-11-18 14:40:09
-# AutoUpdate 2026-11-18 16:41:14
-# AutoUpdate 2026-11-18 16:51:22
-# AutoUpdate 2026-11-18 17:55:08
-# AutoUpdate 2026-11-21 21:31:13
-# AutoUpdate 2026-11-22 10:26:46
-# AutoUpdate 2026-11-23 18:48:49
-# AutoUpdate 2026-11-23 19:29:26
-# AutoUpdate 2026-11-25 10:05:30
-# AutoUpdate 2026-11-25 10:15:30
-# AutoUpdate 2026-11-25 10:32:05
-# AutoUpdate 2026-11-25 21:27:29
-# AutoUpdate 2026-11-26 22:55:28
-# AutoUpdate 2026-11-27 18:32:10
-# AutoUpdate 2026-11-28 09:41:06
-# AutoUpdate 2026-11-28 09:41:41
-# AutoUpdate 2026-11-28 12:43:53
-# AutoUpdate 2026-11-30 18:13:30
-# AutoUpdate 2026-11-30 19:13:11
-# AutoUpdate 2026-11-30 21:29:04
-# AutoUpdate 2026-12-01 11:38:13
-# AutoUpdate 2026-12-01 14:40:07
-# AutoUpdate 2026-12-01 18:35:24
-# AutoUpdate 2026-12-02 09:09:53
-# AutoUpdate 2026-12-02 13:46:06
-# AutoUpdate 2026-12-04 19:04:06
-# AutoUpdate 2026-12-05 08:52:55
-# AutoUpdate 2026-12-06 21:29:27
-# AutoUpdate 2026-12-07 19:48:36
-# AutoUpdate 2026-12-08 18:16:46
-# AutoUpdate 2026-12-08 21:40:02
-# AutoUpdate 2026-12-08 22:06:27
-# AutoUpdate 2026-12-09 10:33:42
-# AutoUpdate 2026-12-11 18:44:37
-# AutoUpdate 2026-12-11 18:52:09
-# AutoUpdate 2026-12-11 21:53:19
-# AutoUpdate 2026-12-13 20:07:17
-# AutoUpdate 2026-12-14 19:25:35
-# AutoUpdate 2026-12-14 19:28:39
-# AutoUpdate 2026-12-14 19:31:00
-# AutoUpdate 2026-12-15 20:12:24
-# AutoUpdate 2026-12-15 20:57:37
-# AutoUpdate 2026-12-16 09:44:54
-# AutoUpdate 2026-12-16 15:13:21
-# AutoUpdate 2026-12-16 22:04:05
-# AutoUpdate 2026-12-17 18:56:58
-# AutoUpdate 2026-12-18 19:49:39
-# AutoUpdate 2026-12-20 11:22:07
-# AutoUpdate 2026-12-20 11:59:19
-# AutoUpdate 2026-12-20 20:08:38
