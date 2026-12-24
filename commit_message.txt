@@ -1,1 +1,1 @@
-test: adjust helper functions [20261224_123859]
+docs: improve endpoint documentation [20261224_125037]
