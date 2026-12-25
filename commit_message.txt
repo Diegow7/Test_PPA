@@ -1,1 +1,1 @@
-style: simplify validation logic [20261225_121504]
+refactor: improve endpoint documentation [20261225_170704]
