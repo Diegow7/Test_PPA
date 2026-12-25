@@ -1,1 +1,1 @@
-style: prevent duplicate records [20261224_125145]
+style: simplify validation logic [20261225_121504]
