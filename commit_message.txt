@@ -1,1 +1,1 @@
-refactor: improve endpoint documentation [20261225_170704]
+chore: handle null values in requests [20261225_194858]
