@@ -1,1 +1,1 @@
-chore: handle null values in requests [20261225_194858]
+chore: extract reusable methods [20261225_204655]
