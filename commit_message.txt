@@ -1,1 +1,1 @@
-fix: update validation logic [20261226_173647]
+refactor: improve endpoint documentation [20261226_190954]
