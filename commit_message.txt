@@ -1,1 +1,1 @@
-feat: enhance test coverage [20261226_204747]
+style: add plate validation helper [20261227_085812]
