@@ -1,1 +1,1 @@
-refactor: improve endpoint documentation [20261226_190954]
+refactor: adjust helper functions [20261226_191003]
