@@ -1,1 +1,1 @@
-refactor: handle null values in requests [20261230_183316]
+feat: extract reusable methods [20261231_120627]
