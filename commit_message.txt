@@ -1,1 +1,1 @@
-docs: improve code quality [20270102_074820]
+feat: adjust helper functions [20270102_113841]
